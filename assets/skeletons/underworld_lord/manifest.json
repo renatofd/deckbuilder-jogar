@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "underworld_lord",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "LordUnderworld",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 1408,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 20
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 60,
+    "Attack B": 61,
+    "Attack C": 61,
+    "Attack D": 61,
+    "Attack E": 95,
+    "Damage": 30,
+    "Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2022-08-10] Librarium Animated - Lord Of The Underworld Releases!/Aekashics Librarium - Lord Of The Underworld Base Release/Base Release/dragonbones_assets/LordUnderworld_ske.json"
+}

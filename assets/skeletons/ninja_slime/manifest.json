@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "ninja_slime",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "SlimeNinja",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 172,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 18
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 39,
+    "Attack B": 39,
+    "Attack C": 30,
+    "Damage": 30,
+    "Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/General Assets/[2021-01-01] December 2020 Base Releases Batch Download!/December 2020 Base Releases Batch!/December 2020 Base Releases Batch!/Animated/Ninja Slime/SlimeNinja_ske.json"
+}

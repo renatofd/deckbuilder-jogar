@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "shuten_doji",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "ShutenD",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 1170,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 25
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 73,
+    "Attack B": 73,
+    "Attack C": 73,
+    "Damage": 30,
+    "Dash": 0,
+    "Defeat": 0,
+    "Evade": 0,
+    "Guard": 0,
+    "Idle": 60,
+    "Ready": 60,
+    "Skill": 10,
+    "Victory": 60,
+    "Weak Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2024-10-24] Librarium Animated - SHUTEN DOJI/Aekashics Librarium - Shuten Doji MinoWhisp DL/MinoWhisp/dragonbones_assets/ShutenDoji_ske.json"
+}

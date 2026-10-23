@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "stitch_rat",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "StitchRat",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 247,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 21
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 65,
+    "Attack B": 65,
+    "Attack C": 65,
+    "Damage": 30,
+    "Dash": 0,
+    "Defeat": 0,
+    "Guard": 0,
+    "Idle": 65,
+    "Ready": 65,
+    "Skill": 0,
+    "Victory": 65,
+    "Weak Idle": 65,
+    "Evade": 10
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2025-11-07] Librarium Animated - The Stitch Rat Full release!/Aekashics Librarium - Stitch Rat Base Release/Base/dragonbones_assets/StitchRat_ske.json"
+}

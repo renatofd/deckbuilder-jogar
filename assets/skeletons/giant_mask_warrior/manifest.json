@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "giant_mask_warrior",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "MaskedWarrior",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 378,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 14
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 40,
+    "Attack B": 60,
+    "Attack C": 78,
+    "Damage": 30,
+    "Dash": 25,
+    "Defeat": 0,
+    "Evade": 25,
+    "Guard": 64,
+    "Idle": 64,
+    "Ready": 64,
+    "Skill": 50,
+    "Sleep": 60,
+    "Victory": 64,
+    "Weak Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2026-02-12] Librarium Animated - Giant Mask Warrior Full Release!/Aekashics Librarium - Giant Mask Warrior MinoWhisp DL/MinoWhisp/dragonbones_assets/MaskedWarrior_ske.json"
+}

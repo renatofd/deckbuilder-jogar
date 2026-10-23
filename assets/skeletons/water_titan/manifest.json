@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "water_titan",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "WaterTitan",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 1239,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 21
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 60,
+    "Attack B": 60,
+    "Attack C": 60,
+    "Damage": 30,
+    "Dash": 30,
+    "Defeat": 0,
+    "Evade": 0,
+    "Guard": 70,
+    "Idle": 70,
+    "Ready": 70,
+    "Victory": 70,
+    "Weak Idle": 70
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2024-05-02] Librarium Animated - WATER TITAN AQUOUS/Aekashics Librarium -Water Titan Aquous MinoWhisp DL/MinoWhisp/dragonbones_assets/WaterTitan_ske.json"
+}

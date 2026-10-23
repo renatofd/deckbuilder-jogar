@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "baron_ozma",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "BaronOzma",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 855,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 27
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 75,
+    "Attack B": 75,
+    "Attack C": 75,
+    "Damage": 30,
+    "Dash": 0,
+    "Defeat": 30,
+    "Evade": 0,
+    "Guard": 0,
+    "Idle": 65,
+    "Ready": 65,
+    "Skill": 0,
+    "Victory": 65,
+    "Weak Idle": 65
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2024-10-10] Librarium Animated - BARON OZMA/Aekashics Librarium - Baron Ozma MinoWhisp DL/MinoWhisp/dragonbones_assets/BaronOzma_ske.json"
+}

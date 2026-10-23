@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "burrowing_worm",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "DeathWorm",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 531,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 20
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 39,
+    "Attack B": 49,
+    "Attack C": 47,
+    "Damage": 30,
+    "Idle": 64
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2020-06-29] Librarium Animated - Death Worm/Aekashics Librarium - Death Worm/dragonbones_assets/DeathWorm_ske.json"
+}

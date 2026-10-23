@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "winter_spirit",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "Yukino",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 1487,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 24
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 52,
+    "Attack B": 52,
+    "Attack C": 58,
+    "Damage": 30,
+    "Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Sprites & Maps/[2022-06-10] Winter Spirit Yukino Complete Release !(4-Dir map sprite, Sliced PSD, Anim source files/Aekashics Librarium - Winter Spirit Yukino COMPLETE/dragonbones_assets/Yukino_ske.json"
+}

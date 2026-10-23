@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "mini_minotaur",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "Minimino",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 438,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 25
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 59,
+    "Attack B": 60,
+    "Attack C": 49,
+    "Damage": 30,
+    "Dash": 25,
+    "Defeat": 10,
+    "Evade": 26,
+    "Guard": 64,
+    "Idle": 64,
+    "Ready": 64,
+    "Skill": 60,
+    "Sleep": 64,
+    "Victory": 64,
+    "Weak Idle": 64
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2026-03-08] Librarium Animated - MiniMinotaur Full Release!/Aekashics Librarium - MiniMinotaur MinoWhisp DL/MinoWhispDL/dragonbones_assets/Minimino_ske.json"
+}

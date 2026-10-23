@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "train_mech",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "Enjin",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 606,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 15
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 44,
+    "Attack B": 44,
+    "Attack C": 44,
+    "Damage": 30,
+    "Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/General Assets/[2021-03-04] February 2021 Base Releases Batch Download!/February 2021 Base Release Batch Download!/February 2021 Base Release Batch Download!/Animated/Train Mech Enjinn/Enjin_ske.json"
+}

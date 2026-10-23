@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "archfiend_beelzebub",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "Beelzebub",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 1924,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 20
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 49,
+    "Attack B": 59,
+    "Attack C": 55,
+    "Damage": 30,
+    "Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Sprites & Maps/[2022-06-10] Arch Fiend Belzebub Complete Release !(4-Dir map sprite, Sliced PSD, Anim source files,/Aekashics Librarium - Archfiend Beelzebub COMPLETE/dragonbones_assets/Beelzebub_ske.json"
+}

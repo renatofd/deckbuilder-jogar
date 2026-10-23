@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "shield_knightess",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "ShieldKnightess",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 327,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 20
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 45,
+    "Attack B": 54,
+    "Attack C": 53,
+    "Damage": 30,
+    "Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/General Assets/[2021-02-02] January 2021 Base Releases Batch Download!/January 2021 Batch Releases!/January 2021 Batch Releases!/Librarium Animated/Shied Knightess/dragonbones_assets/ShieldKnightess_ske.json"
+}

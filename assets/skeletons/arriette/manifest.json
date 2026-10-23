@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "arriette",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "LKArri",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 738,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 26,
+      "windupFrame": 13,
+      "swingTimeScale": 2
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 67,
+    "Attack B": 63,
+    "Attack C": 67,
+    "Attack D": 67,
+    "Attack E": 135,
+    "Attack F": 65,
+    "Damage": 30,
+    "Idle": 61
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2022-08-04] Librarium Animated - Legendary Knight Arriette Releases!/Aekashics Librarium - Legendary Knight Arriette Base Release/Base Release/dragonbones_assets/LKArri_ske.json"
+}

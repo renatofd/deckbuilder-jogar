@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "imperial_soldier",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "BasicsImperialSoldier",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 352,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 27
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 50,
+    "Attack B": 71,
+    "Attack C": 50,
+    "Damage": 30,
+    "DamageGuard": 30,
+    "DamageGuardAlt": 30,
+    "Dash": 25,
+    "Defeat": 0,
+    "Evade": 25,
+    "Guard": 65,
+    "GuardAlt": 65,
+    "Idle": 65,
+    "Ready": 65,
+    "Skill": 72,
+    "Sleep": 65,
+    "Victory": 65,
+    "Weak Idle": 65
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2026-03-22] Librarium Animated - Imperial Soldier Full Release!/Aekashics Librarium - Imperial Soldier MinoWhisp DL/MinoWhisp/dragonbones_assets/BasicsImperialSoldier_ske.json"
+}

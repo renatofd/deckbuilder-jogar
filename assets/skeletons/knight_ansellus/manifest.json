@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "knight_ansellus",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "LKAnsellus",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 795,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 23
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 66,
+    "Attack B": 56,
+    "Attack C": 58,
+    "Damage": 30,
+    "Idle": 66
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Sprites & Maps/[2022-06-19] Legendary Knight Ansellus Complete Release! (4-Dir map sprite, Sliced PSD, An/Aekashics Librarium - Legendary Knight Ansellus/dragonbones_assets/LKAnsellus_ske.json"
+}

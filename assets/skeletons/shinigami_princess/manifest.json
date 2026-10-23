@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "shinigami_princess",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "ShinigamiP",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 291,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 17
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 45,
+    "Attack B": 54,
+    "Attack C": 64,
+    "Damage": 30,
+    "Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/General Assets/[2021-05-04] April 2021 Base Releases Batch Download!/April 2021 Base Releases Batch Download!/April 2021 Base Releases Batch Download!/Librarium Animated/Shinigami Princess/ShinigamiP_ske.json"
+}

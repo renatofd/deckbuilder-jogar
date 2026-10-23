@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "titanoboa",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "titanoboa",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 1255,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 23
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 69,
+    "Attack B": 77,
+    "Attack C": 45,
+    "Damage": 30,
+    "Idle": 61
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2022-09-24] Librarium Animated - Titanoboa/Aekashics Librarium - Titanoboa Base Release/Base Release/dragonbones_assets/titanoboa_ske.json"
+}

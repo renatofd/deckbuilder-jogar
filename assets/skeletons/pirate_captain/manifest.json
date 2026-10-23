@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "pirate_captain",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "PirateCap",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 336,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 25
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 74,
+    "Attack B": 90,
+    "Attack C": 82,
+    "Damage": 30,
+    "Dash": 0,
+    "Defeat": 0,
+    "Evade": 0,
+    "Guard": 0,
+    "Idle": 71,
+    "Ready": 71,
+    "Skill": 0,
+    "Victory": 71,
+    "Weak Idle": 71
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2025-06-01] Full Release Librarium Animated - Pirate Captain Morgan/Aekashics Librarium - Pirate Captain Morgan MinoWhisp DL/MinoWhisp/dragonbones_assets/PirateCap_ske.json"
+}

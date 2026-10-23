@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "ascended_daimyo",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "ADaimyo",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 474,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 26
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 61,
+    "Attack B": 64,
+    "Attack C": 66,
+    "Damage": 30,
+    "Dash": 0,
+    "Defeat": 0,
+    "Evade": 0,
+    "Guard": 0,
+    "Idle": 65,
+    "Victory": 65,
+    "Weak Idle": 65
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2024-01-31] Librarium Animated - ASCENDED DAIMYO/Aekashics Librarium - Ascended Daimyo Base Release/dragonbones_assets/ADaimyo_ske.json"
+}

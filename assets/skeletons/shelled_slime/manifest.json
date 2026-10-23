@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "shelled_slime",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "Blubbit",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 124,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 24
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 65,
+    "Attack B": 69,
+    "Attack C": 68,
+    "Damage": 30,
+    "Dash": 25,
+    "Defeat": 10,
+    "Evade": 25,
+    "Guard": 60,
+    "Idle": 60,
+    "Ready": 60,
+    "Skill A": 83,
+    "Skill B": 63,
+    "Sleep": 60,
+    "Victory": 60,
+    "Weak Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2026-04-23] Librarium Animated - Slime Blubbit Full Release!/Aekashics Librarium - Blubbit MinoWhisp DL/MinoWhisp/dragonbones_assets/Blubbit_ske.json"
+}

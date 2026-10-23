@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "monster_snail",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "mSnail",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 273,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 20
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 35,
+    "Attack B": 39,
+    "Attack C": 49,
+    "Damage": 30,
+    "Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/General Assets/[2021-02-02] January 2021 Base Releases Batch Download!/January 2021 Batch Releases!/January 2021 Batch Releases!/Librarium Animated/Monster Snail/dragonbones_assets/mSnail_ske.json"
+}

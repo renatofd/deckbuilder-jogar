@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "sun_priestess",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "SunPriestess2025",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 408,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 22
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 64,
+    "Attack B": 64,
+    "Attack C": 69,
+    "Damage": 30,
+    "Dash": 0,
+    "Defeat": 0,
+    "Evade": 0,
+    "Guard": 65,
+    "Idle": 65,
+    "Ready": 65,
+    "Skill": 0,
+    "Victory": 65,
+    "Weak Idle": 65
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2025-07-25] Librarium Animated Full Release - Sun Priestess 2025/Aekashics Librarium - Sun Priestess 2025 Base Release/dragonbones_assets/SunPriestess2025_ske.json"
+}

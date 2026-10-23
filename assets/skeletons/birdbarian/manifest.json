@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "birdbarian",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "Birdbarian",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 879,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 23
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 65,
+    "Attack B": 69,
+    "Attack C": 65,
+    "Damage": 30,
+    "Dash": 0,
+    "Defeat": 10,
+    "Evade": 0,
+    "Guard": 0,
+    "Idle": 60,
+    "Ready": 60,
+    "Victory": 60,
+    "Weak Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2024-08-30] Librarium Animated - THE BIRDBARIAN/Aekashics Librarium - Birdbarian MinoWhisp DL/MinoWhisp/dragonbones_assets/Birdbarian_ske.json"
+}

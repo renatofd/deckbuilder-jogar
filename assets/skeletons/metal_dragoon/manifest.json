@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "metal_dragoon",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "MetalDragoon",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 719,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 26
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 75,
+    "Attack B": 75,
+    "Attack C": 126,
+    "Attack D": 75,
+    "Damage": 38,
+    "Dash": 75,
+    "Defeat": 0,
+    "Evade": 38,
+    "Guard": 75,
+    "Idle": 75,
+    "Weak Idle": 75,
+    "victory": 75
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2023-11-19] Librarium Animated - METAL DRAGOON/Aekashics Librarium - Metal Dragoon Base Release/Aekashics Librarium - Metal Dragoon Base Release/dragonbones_assets/MetalDragoon_ske.json"
+}

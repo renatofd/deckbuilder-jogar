@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "elderwood_colossus",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "Elderwood",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 632,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 30
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 76,
+    "Attack B": 65,
+    "Attack C": 65,
+    "Damage": 30,
+    "Dash": 10,
+    "Defeat": 10,
+    "Evade": 10,
+    "Guard": 10,
+    "Idle": 70,
+    "Ready": 70,
+    "Skill": 10,
+    "Victory": 70,
+    "Weak Idle": 65
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2025-05-28] Full Release Librarium Animated - Elderwood Colossus/Aekashics Librarium - Elder Colossus MinoWhisp DL/MinoWhisp/dragonbones_assets/Elderwood_ske.json"
+}

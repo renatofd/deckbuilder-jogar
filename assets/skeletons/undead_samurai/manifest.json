@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "undead_samurai",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "SupremeUndead",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 701,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 26
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 66,
+    "Attack B": 69,
+    "Attack C": 66,
+    "Damage": 30,
+    "Dash": 10,
+    "Defeat": 10,
+    "Evade": 10,
+    "Guard": 60,
+    "Idle": 60,
+    "Victory": 60,
+    "Weak Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2024-02-01] Librarium Animated - SUPREME UNDEAD SAMURAI/Aekashics Librarium - Supreme Undead MinoWhisp DL/MinoWhisp/dragonbones_assets/SupremeUndead_ske.json"
+}

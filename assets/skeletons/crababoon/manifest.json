@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "crababoon",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "crababoon",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 504,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 20
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 47,
+    "Attack B": 49,
+    "Attack C": 47,
+    "Damage": 30,
+    "Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/General Assets/[2021-06-08] May 2021 Base Releases Batch update!/May 2021 Base Releases Batch Download!/May 2021 Base Releases Batch Download!/Animated Releases/Crababoon/crababoon_ske.json"
+}

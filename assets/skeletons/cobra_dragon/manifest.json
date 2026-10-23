@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "cobra_dragon",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "Pythis",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 649,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 31
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 70,
+    "Attack B": 66,
+    "Attack C": 60,
+    "Damage": 30,
+    "Dash": 30,
+    "Defeat": 18,
+    "Evade": 30,
+    "Guard": 66,
+    "Idle": 66,
+    "Ready": 66,
+    "Skill": 75,
+    "Sleep": 60,
+    "Victory": 66,
+    "WeakIdle": 120
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2026-01-28] Librarium Animated - Cobra Dragon Pythis Full Release!/Aekashics Librarium - Cobra Dragon Pythis MinoWhisp DL/MinoWhisp/dragonbones_assets/Pythis_ske.json"
+}

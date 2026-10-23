@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "priestess_geva",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "Geva",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 285,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 17
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 40,
+    "Attack B": 40,
+    "Attack C": 40,
+    "Damage": 30,
+    "Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2020-02-01] Librarium Animated - High Priestess Geva Base Release!/Aekashics Librarium - High Priestess GEva/dragonbones_assets/Geva_ske.json"
+}

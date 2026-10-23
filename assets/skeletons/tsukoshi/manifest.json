@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "tsukoshi",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "Tsukoshi",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 1000,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 21,
+      "windupFrame": 12,
+      "swingTimeScale": 2
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 61,
+    "Attack B": 60,
+    "Attack C": 61,
+    "Attack D": 61,
+    "Attack E": 109,
+    "Damage": 30,
+    "Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2023-08-30] Librarium Animated - Little God Tsukoshi Releases!/Aekashics Librarium - Little God Tsukoshi MinoWhisp DL/MinoWhisp/dragonbones_assets/Tsukoshi_ske.json"
+}

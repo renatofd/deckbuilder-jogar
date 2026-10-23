@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "butcher",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "TheButcher",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 367,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 22
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 65,
+    "Attack B": 70,
+    "Attack C": 65,
+    "Damage": 30,
+    "Dash": 10,
+    "Defeat": 10,
+    "Evade": 10,
+    "Guard": 10,
+    "Idle": 70,
+    "Ready": 70,
+    "Skill": 10,
+    "Victory": 70,
+    "Weak Idle": 70
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2025-07-30] Librarium Animated Full Release - THE BUTCHER/Aekashics Librarium - The Butcher Base Release/dragonbones_assets/TheButcher_ske.json"
+}

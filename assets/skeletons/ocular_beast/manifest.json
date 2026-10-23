@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "ocular_beast",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "OcularBeast",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 262,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 21
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 83,
+    "Attack B": 68,
+    "Damage": 30,
+    "Dash": 10,
+    "Defeat": 10,
+    "Evade": 10,
+    "Guard": 10,
+    "Idle": 70,
+    "Ready": 70,
+    "Skill": 10,
+    "Victory": 70,
+    "Weak Idle": 65
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2025-11-11] Librarium Animated - The Ocular Beast Full Release!/Aekashics Librarium - Ocular Beast Minowhisp DL/MinoWhisp/dragonbones_assets/OcularBeast_ske.json"
+}

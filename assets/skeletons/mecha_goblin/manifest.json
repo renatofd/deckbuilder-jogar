@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "mecha_goblin",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "GoblinGove",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 423,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 16
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 49,
+    "Attack B": 49,
+    "Attack C": 30,
+    "Attack D": 39,
+    "Damage": 30,
+    "Idle": 64
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2019-10-02] Librarium Animated - Mecha Goblin Gove Base Release!/Aekashics Librarium - Mecha Goblin Gove/dragonbones_assets/GoblinGove_ske.json"
+}

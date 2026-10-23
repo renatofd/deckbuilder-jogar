@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "akane",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "Akane",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 1070,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 21,
+      "windupFrame": 15,
+      "swingTimeScale": 2
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 67,
+    "Attack B": 67,
+    "Attack C": 67,
+    "Damage": 30,
+    "Dash": 0,
+    "Defeat": 0,
+    "Evade": 10,
+    "Guard": 0,
+    "Idle": 60,
+    "Ready": 60,
+    "Skill": 0,
+    "Victory": 60,
+    "Weak Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2025-02-25] Full Release Librarium Animated - Sword Girl Akane/Aekashics Librarium - Sword Girl Akane MinoWhisp DL/MinoWhisp/dragonbones_assets/Akane_ske.json"
+}

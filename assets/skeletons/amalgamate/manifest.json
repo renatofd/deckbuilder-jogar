@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "amalgamate",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "amalgamate",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 606,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 20
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 52,
+    "Attack B": 51,
+    "Attack C": 66,
+    "Damage": 30,
+    "Idle": 69
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/General Assets/[2021-04-02] March 2021 Base Releases Batch Download!/March 2021 Base Releases Batch Download!/March 2021 Base Releases Batch Download!/Librarium Animated/Amalgamate/amalgamate_ske.json"
+}

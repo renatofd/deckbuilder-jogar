@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "flesh_goddess_second",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "FleshGoddessSecond",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 972,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 25
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 70,
+    "Attack B": 60,
+    "Attack C": 79,
+    "Damage": 30,
+    "Dash": 25,
+    "Defeat": 0,
+    "Evade": 25,
+    "Guard": 75,
+    "Idle": 75,
+    "Ready": 75,
+    "Skill": 59,
+    "Sleep": 75,
+    "Victory": 75,
+    "Weak Idle": 75
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2026-06-19] Librarium Animated- Goddess Of Flesh Second Phase Full release!/Aekashics Librarium - Flesh Goddess Second Phase MinoWhisp DL/MinoWhisp/dragonbones_assets/FleshGoddessSecond_ske.json"
+}

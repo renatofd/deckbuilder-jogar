@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "living_cactus",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "BasicsLivingCactus",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 208,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 37
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 80,
+    "Attack B": 94,
+    "Attack C": 62,
+    "Damage": 30,
+    "Dash": 25,
+    "Defeat": 0,
+    "Evade": 25,
+    "Guard": 60,
+    "Idle": 60,
+    "Ready": 60,
+    "Skill": 47,
+    "Sleep": 60,
+    "Victory": 60,
+    "Weak Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2026-03-29] Librarium Animated - Living Cactus Full Release!/Aekashics Librarium - Living Cactus MinoWhisp DL/MinoWhisp/dragonbones_assets/BasicsLivingCactus_ske.json"
+}

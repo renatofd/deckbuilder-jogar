@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "corpse_flower",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "CorpseFlower",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 1089,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 26
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 65,
+    "Attack B": 60,
+    "Attack C": 60,
+    "Damage": 30,
+    "Dash": 30,
+    "Defeat": 0,
+    "Evade": 30,
+    "Guard": 69,
+    "Idle": 69,
+    "Victory": 69,
+    "Weak Idle": 69
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2023-11-28] Librarium Animated - CORPSE FLOWER/Aekashics Librarium - Corpse Flower -MinoWhisp DL/MinoWhisp/dragonbones_assets/CorpseFlower_ske.json"
+}

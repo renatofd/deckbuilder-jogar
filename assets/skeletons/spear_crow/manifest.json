@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "spear_crow",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "SpearCrow",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 383,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 21
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 61,
+    "Attack B": 52,
+    "Attack C": 60,
+    "Damage": 30,
+    "Dash": 36,
+    "Defeat": 0,
+    "Evade": 36,
+    "Guard": 69,
+    "Idle": 69,
+    "Ready": 69,
+    "Skill": 61,
+    "Sleep": 75,
+    "Victory": 69,
+    "Weak Idle": 75
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2026-02-18] Librarium Animated - Spear Crow Full Release!/Aekashics Librarium - Spear Crow MinoWhisp DL/MinoWhisp/dragonbones_assets/SpearCrow_ske.json"
+}

@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "voltffalo",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "Voltffalo",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 281,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 25
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 75,
+    "Attack B": 67,
+    "Attack C": 50,
+    "Damage": 30,
+    "Dash": 25,
+    "Defeat": 0,
+    "Evade": 25,
+    "Guard": 65,
+    "Idle": 65,
+    "Ready": 65,
+    "Skill A": 60,
+    "Skill B": 70,
+    "Sleep": 65,
+    "Victory": 65,
+    "Weak Idle": 65
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2026-05-08] Librarium Animated - Electric Buffalo Voltffalo Full Release!/Aekashics Librarium - Voltffalo MinoWhisp DL/MinoWhisp/dragonbones_assets/Voltffalo_ske.json"
+}

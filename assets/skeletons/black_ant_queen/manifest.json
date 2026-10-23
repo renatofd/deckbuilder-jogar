@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "black_ant_queen",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "BlackAntQueen2025",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 390,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 22
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 72,
+    "Attack B": 75,
+    "Attack C": 83,
+    "Damage": 30,
+    "Dash": 10,
+    "Defeat": 10,
+    "Evade": 10,
+    "Guard": 60,
+    "Idle": 75,
+    "Ready": 75,
+    "Skill": 10,
+    "Victory": 75,
+    "Weak Idle": 75
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2025-06-22] Full Release Librarium Animated - Black Ant Queen 2025/Aekashics Librarium - Black Ant Queen 2025 - MinoWhisp DL/MinoWhisp/dragonbones_assets/BlackAntQueen2025_ske.json"
+}

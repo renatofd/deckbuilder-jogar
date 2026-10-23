@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "eclipse_acolyte",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "UndeadMage",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 1337,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 25
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 60,
+    "Attack B": 60,
+    "Attack C": 70,
+    "Damage": 30,
+    "Idle": 65
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2023-05-08] Librarium Animated - Undead Mage releases!/Aekashics Librarium - Undead Mage MinoWhisp DL/MinoWhisp/dragonbones_assets/UndeadMage_ske.json"
+}

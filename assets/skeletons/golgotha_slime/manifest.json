@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "golgotha_slime",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "SlimeBossGolgotha",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 571,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 20
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 39,
+    "Attack B": 47,
+    "Attack C": 44,
+    "Attack D": 35,
+    "Damage": 30,
+    "Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2020-03-23] Librarium Animated - Slime Boss Golgotha/Aekashics Librarium - Slime Boss Golgotha/Aekashics Librarium - Slime Boss Golgotha/dragonbones_assets/SlimeBossGolgotha_ske.json"
+}

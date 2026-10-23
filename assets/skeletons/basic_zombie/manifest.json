@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "basic_zombie",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "ZombieA",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 302,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 27
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 85,
+    "Attack B": 59,
+    "Attack C": 59,
+    "Damage": 29,
+    "Dash": 25,
+    "Defeat": 0,
+    "Evade": 25,
+    "Guard": 58,
+    "Idle": 58,
+    "Skill": 59,
+    "Sleep": 58,
+    "Victory": 58,
+    "Weak Idle": 58
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2026-06-23] Librarium Animated - Basic Zombie Full Release!/Aekashics Librarium - Basic Zombie MinoWhisp DL/MinoWhisp/dragonbones_assets/ZombieA_ske.json"
+}

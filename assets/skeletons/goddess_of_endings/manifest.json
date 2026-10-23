@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "goddess_of_endings",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "GodEndings",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 438,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 25
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 68,
+    "Attack B": 77,
+    "Attack C": 72,
+    "Damage": 30,
+    "Dash": 10,
+    "Defeat": 10,
+    "Evade": 10,
+    "Guard": 10,
+    "Idle": 75,
+    "Ready": 75,
+    "Skill": 10,
+    "Victory": 80,
+    "Weak Idle": 75
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2025-05-31] Full release Librarium Animated - Goddess Of Endings/Aekashics Librarium - Goddess Of Endings MinoWhisp DL/MinoWhisp/dragonbones_assets/GodEndings_ske.json"
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "edmund",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "Edmund",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 243,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 18,
+      "windupFrame": 14,
+      "swingTimeScale": 2
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "eyeAnchor": {
+    "x": 3,
+    "y": 211
+  },
+  "available": {
+    "Attack A": 41,
+    "Attack B": 60,
+    "Attack C": 45,
+    "Damage": 30,
+    "Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/General Assets/[2019-07-01] June Second Update Cycle Charged post!/Aekashics Librarium - Edmund Herald Of The Storm/dragonbones_assets/Edmund_ske.json"
+}

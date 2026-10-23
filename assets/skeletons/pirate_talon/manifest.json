@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "pirate_talon",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "PirateTalon",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 283,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 21
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 65,
+    "Attack B": 65,
+    "Attack C": 70,
+    "Damage": 30,
+    "Dash": 0,
+    "Defeat": 0,
+    "Evade": 10,
+    "Guard": 70,
+    "Idle": 70,
+    "Ready": 70,
+    "Skill": 0,
+    "Victory": 70,
+    "Weak Idle": 70
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2025-07-28] Librarium Animated Full Release - Swashbuckler Pirate Talon/Aekashics Librarium - Swashbuckler Pirate Talon Dragon Base Release/dragonbones_assets/PirateTalon_ske.json"
+}

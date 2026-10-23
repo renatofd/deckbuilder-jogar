@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "carrion_vulture",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "CarrionVulture",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 178,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 21
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 59,
+    "Attack B": 65,
+    "Attack C": 65,
+    "Damage": 30,
+    "Dash": 10,
+    "Defeat": 10,
+    "Evade": 10,
+    "Guard": 60,
+    "Idle": 69,
+    "Ready": 69,
+    "Skill": 10,
+    "Victory": 69,
+    "Weak Idle": 65
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2025-11-13] Librarium Animated - Carrion Vulture Full Release!/Aekashics Librarium - Carrion Vulture MinoWhisp DL/MinoWhisp/dragonbones_assets/CarrionVulture_ske.json"
+}

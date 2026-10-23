@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "lady_sphinx",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "LadySphinx",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 1532,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 20
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 60,
+    "Attack B": 55,
+    "Attack C": 49,
+    "Attack D": 55,
+    "Attack E": 55,
+    "Idle": 60,
+    "Damage": 30
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2023-07-31] Librarium Animated - Lady Sphinx releases!/Aekashics Librarium - Lady Sphinx MinoWhisp DL/MinoWhisp/dragonbones_assets/LadySphinx_ske.json"
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "tomb_reaper",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "TombReaper",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 864,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 26
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 85,
+    "Attack B": 80,
+    "Attack C": 96,
+    "Damage": 30,
+    "Dash": 30,
+    "Defeat": 60,
+    "Evade": 30,
+    "Guard": 80,
+    "Idle": 80,
+    "Ready": 80,
+    "Skill": 50,
+    "Victory": 80,
+    "Weak Idle": 80
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2026-01-12] Librarium Animated - Cosmic Dragon Tomb Reaper Full Release!/Aekashics Librarium - Cosmic Dragon Tomb Reaper MinoWhisp DL/Minowhisp/dragonbones_assets/TombReaper_ske.json"
+}

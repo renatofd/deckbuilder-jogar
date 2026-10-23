@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "wall_demon",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "DemonWall",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 1879,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 24
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 60,
+    "Attack B": 74,
+    "Attack C": 50,
+    "Attack D": 50,
+    "Attack E": 65,
+    "Damage": 30,
+    "Idle": 65
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2023-04-23] Librarium Animated - Wall Demon Releases!/Aekashics Librarium - Wall Demon MinoWhisp DL/MinoWhisp/dragonbones_assets/DemonWall_ske.json"
+}

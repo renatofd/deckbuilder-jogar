@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "eldritch_abomination",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "EldritchAbom2025",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 572,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 21
+    },
+    "hit": {
+      "name": "Damage"
+    },
+    "death": {
+      "name": "Defeat"
+    }
+  },
+  "available": {
+    "Attack A": 65,
+    "Attack B": 97,
+    "Attack C": 65,
+    "Damage": 30,
+    "Dash": 25,
+    "Defeat": 10,
+    "Evade": 25,
+    "Guard": 65,
+    "Idle": 65,
+    "Ready": 65,
+    "Skill": 60,
+    "Sleep": 65,
+    "Victory": 65,
+    "Weak Idle": 86
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2026-02-01] Librarium Animated - Eldritch Abomination 2025 ver Full Release!/Aekashics Librarium - Eldritch Abomination 2025 MinoWhisp DL/MinoWhisp/dragonbones_assets/EldritchAbom2025_ske.json"
+}

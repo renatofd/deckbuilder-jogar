@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "hell_manticore",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "HellManticore",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 1206,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 21
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 60,
+    "Attack B": 60,
+    "Attack C": 60,
+    "Attack D": 60,
+    "Damage": 30,
+    "Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2023-07-24] Librarium Animated - Hell Manticore Releases!/Aekashics Librarium - Hell Manticore MinoWhisp DL/MinoWhisp/dragonbones_assets/HellManticore_ske.json"
+}

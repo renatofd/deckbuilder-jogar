@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "hunter_slime",
+  "skeleton": "skeleton.json",
+  "atlas": "atlas.json",
+  "texture": "texture.png",
+  "armature": "HunterSlime",
+  "frameRate": 30,
+  "facing": "left",
+  "bodyHeight": 137,
+  "anims": {
+    "idle": {
+      "name": "Idle"
+    },
+    "attack": {
+      "name": "Attack A",
+      "impactFrame": 26
+    },
+    "hit": {
+      "name": "Damage"
+    }
+  },
+  "available": {
+    "Attack A": 51,
+    "Attack B": 55,
+    "Attack C": 51,
+    "Attack D": 55,
+    "Damage": 30,
+    "Idle": 60
+  },
+  "source": "E:/Recursos/Artistas/Aekashics/Animated Battlers/[2020-04-17] Librarium Animated - Hunter Slime/Aekashics Librarium - Hunter Slime/Aekashics Librarium - Hunter Slime/dragonbones_assets/HunterSlime_ske.json"
+}
